@@ -1,0 +1,14 @@
+{
+  "name": "pass-io",
+  "version": "1.0.0",
+  "description": "pass.io — Lightweight Event Booking, Fair Queue Waitlist, 30s Rotating QR Ticketing, Verified Resale, and Host/Admin Platform",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

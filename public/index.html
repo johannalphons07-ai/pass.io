@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pass.io — Curated Events, Waitlisting &amp; Dynamic Ticketing</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <!-- jsQR library for QR code detection from video -->
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/jsqr.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#discover" class="brand">
+        <span class="brand-mark neon-ticket-logo" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="neonTicketGrad" x1="4" y1="8" x2="36" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38bdf8" />
+                <stop offset="50%" stop-color="#a855f7" />
+                <stop offset="100%" stop-color="#ff3b5c" />
+              </linearGradient>
+            </defs>
+            <path d="M5 13.5C5 11.8431 6.34315 10.5 8 10.5H32C33.6569 10.5 35 11.8431 35 13.5V16.6C33.3 16.9 32 18.3 32 20C32 21.7 33.3 23.1 35 23.4V26.5C35 28.1569 33.6569 29.5 32 29.5H8C6.34315 29.5 5 28.1569 5 26.5V23.4C6.7 23.1 8 21.7 8 20C8 18.3 6.7 16.9 5 16.6V13.5Z" fill="rgba(17,17,28,0.88)" stroke="url(#neonTicketGrad)" stroke-width="2.1" />
+            <line x1="14.5" y1="13" x2="14.5" y2="27" stroke="url(#neonTicketGrad)" stroke-width="1.4" stroke-dasharray="2.4 2.4" stroke-linecap="round" />
+            <path d="M21 16.2L22.2 18.6L24.8 19L22.9 20.8L23.4 23.4L21 22.1L18.6 23.4L19.1 20.8L17.2 19L19.8 18.6L21 16.2Z" fill="url(#neonTicketGrad)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>pass.io</strong>
+          <small>LIVE ACCESS</small>
+        </span>
+      </a>
+
+      <nav class="nav-tabs" id="nav-tabs" aria-label="Primary Navigation"></nav>
+
+      <div class="topbar-right">
+        <div id="auth-controls" class="auth-controls"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-main" class="container"></main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
